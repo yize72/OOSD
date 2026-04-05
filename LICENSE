@@ -1,24 +1,54 @@
-This is free and unencumbered software released into the public domain.
+OOSD Academic Research License
+Version 1.0
+Copyright (c) 2026 Lijun Cao, Xilong Tao, Wenqiang Zhang, Baoran Hou, Zicheng Jiao
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+This repository and the OOSD dataset contained herein (the "Dataset") are made available solely for non-commercial academic research and educational purposes, subject to the terms below.
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+1. Grant of License
+Subject to your compliance with this License, the authors grant you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to access, download, use, reproduce, and modify the Dataset solely for:
+(a) non-commercial academic research; and
+(b) non-commercial educational purposes.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+2. Restrictions
+You may NOT, without prior written permission from the authors:
+(a) use the Dataset, in whole or in part, for any commercial purpose;
+(b) sell, license, sublicense, rent, lease, or otherwise distribute the Dataset for commercial gain;
+(c) use the Dataset to provide services to third parties for a fee;
+(d) use the Dataset in any product, system, or service intended for commercial deployment;
+(e) remove, alter, or obscure any copyright, authorship, attribution, or license notices.
 
-For more information, please refer to <https://unlicense.org>
+3. Mandatory Attribution and Citation
+Any use of the Dataset, including but not limited to research, benchmarking, model training, evaluation, publication, presentation, thesis, report, derivative annotation, or derivative dataset creation, must include clear attribution to the OOSD dataset and must cite the corresponding dataset source in an academically appropriate manner.
+
+Required attribution statement:
+"This work uses the OOSD dataset released by Lijun Cao, Xilong Tao, Wenqiang Zhang, Baoran Hou, and Zicheng Jiao (2026)."
+
+If you publish any paper, preprint, thesis, report, presentation, poster, model card, benchmark result, or other public output based on the Dataset, you must cite the Dataset using the citation information provided in this repository.
+
+4. Redistribution
+Redistribution of the original Dataset or any substantial portion of it is permitted only for non-commercial academic research and educational purposes, provided that:
+(a) this License is included in full;
+(b) all copyright, attribution, and citation notices are preserved; and
+(c) recipients are informed that any use is subject to this License.
+
+5. Derivative Works
+You may create derivative works, including annotations, subsets, processed versions, and research models trained on the Dataset, solely for non-commercial academic research and educational purposes.
+Any public release of derivative materials must:
+(a) clearly acknowledge that they are derived from OOSD;
+(b) include this License or a link to it;
+(c) state what modifications were made; and
+(d) preserve the required attribution and citation obligations.
+
+6. No Warranty
+THE DATASET IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF ACCURACY, COMPLETENESS, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+
+7. Limitation of Liability
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE DATASET OR THE USE OR OTHER DEALINGS IN THE DATASET.
+
+8. Termination
+This License automatically terminates if you fail to comply with any of its terms. Upon termination, you must cease all use of the Dataset and delete all copies in your possession or control.
+
+9. Governing Notice
+This License constitutes the complete agreement for the permitted use of the Dataset unless otherwise explicitly agreed in writing by the authors.
+
+For permissions beyond the scope of this License, please contact the repository maintainers, please contact: Taoxilong72@163.com
